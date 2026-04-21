@@ -1,0 +1,93 @@
+h2{
+  color: #274e24;
+  font-weight: 900;
+  margin: 0 0 16px 0;
+}
+
+.controls{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.controls button{
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 2px solid #7cb26c;
+  background: #ecf9e5;
+  color: #1f4727;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.controls button:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(40, 80, 28, 0.18);
+  background: #d8f0c9;
+}
+
+.controls span{
+  font-weight: 900;
+  letter-spacing: .2px;
+  color: #274e24;
+}
+
+.weekdays{
+  display:grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align:center;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .2px;
+  color: #3f5d38;
+  margin-bottom: 10px;
+}
+
+.calendar{
+  display:grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.day{
+  height: 74px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.05);
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content:center;
+  position: relative;
+  overflow: hidden;
+  color: #274e24;
+}
+
+.day span{
+  font-weight: 900;
+  letter-spacing: .2px;
+  color: #274e24;
+}
+
+.amount{
+  font-size: 11px;
+  margin-top: 6px;
+  font-weight: 800;
+  color: #2f5d2c;
+}
+
+.good{
+  border-color: rgba(132,204,22,.28);
+  background: rgba(132,204,22,.12);
+}
+.warning{
+  border-color: rgba(251,191,36,.30);
+  background: rgba(251,191,36,.12);
+}
+.exceeded{
+  border-color: rgba(239,68,68,.30);
+  background: rgba(239,68,68,.10);
+}
